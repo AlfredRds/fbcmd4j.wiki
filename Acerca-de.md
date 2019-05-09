@@ -1,0 +1,1 @@
+Bienvenidos a Facebook! Mi aplicación cuenta con lo que son las funcionalidades básicas de Facebook para Java, utilizando las librerias de Facebook4J y RestFb, podemos conectarnos a Facebook y obtener nuestro feed , nuestro muro y además poder publicar en grupos de Facebook que administremos desde la terminal! Espero que les guste la aplicación.
