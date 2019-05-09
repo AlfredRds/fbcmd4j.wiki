@@ -1,1 +1,1 @@
-![Diagrama de flujo de la app](https://drive.google.com/file/d/1OvJeBiDoJY11q3-HISadwZnWvE3j2vqb/view?usp=sharing)
+![Diagrama de flujo de la app](https://lh6.googleusercontent.com/Ppi21LfE3d9WMfRik4Z0hp6_EQ9fFv66hc-b3Sw3c2VJ897jehLMQAM2nFnBX59iOiFsQLBbKVK2eici1KPt=w1920-h888)
